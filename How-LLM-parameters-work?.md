@@ -17,4 +17,4 @@ Similar to temperature and top_p, the general recommendation is to alter the fre
 
 Before starting with some basic examples, keep in mind that your results may vary depending on the version of LLM you use.
 
-Source : [Prompt Engineering Guide](https://www.promptingguide.ai/introduction/settings)
+Source: [Prompt Engineering Guide](https://www.promptingguide.ai/introduction/settings)
